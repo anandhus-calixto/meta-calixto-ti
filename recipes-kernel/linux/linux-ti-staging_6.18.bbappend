@@ -1,0 +1,5 @@
+KERNEL_GIT_URI = "git://github.com/anandhus-calixto/calixto-ti-linux.git"
+KERNEL_GIT_PROTOCOL = "https"
+BRANCH = "6.18.y"
+SRCREV = "dfde8f8a5e3a81a0b34b8756ceedf6a90f799268"
+KERNEL_REPRODUCIBILITY_PATCHES = ""
